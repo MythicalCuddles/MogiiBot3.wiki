@@ -1,5 +1,3 @@
-# Commands
-
 ## Chat Commands
 
 **F** - Makes the bot respond saying "Respects have been paid."
