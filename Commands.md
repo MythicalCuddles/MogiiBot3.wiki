@@ -1,10 +1,10 @@
-#Commands
+# Commands
 
-##Chat Commands
+## Chat Commands
 
 **F** - Makes the bot respond saying "Respects have been paid."
 
-##Public / User Commands
+## Public / User Commands
 
 **$about** - Sends information about the bot, including up-time, different counters and other cool things!
 
@@ -15,15 +15,15 @@
 **$flip** - Flips a two sided coin, either landing on Heads or Tails.
 
 
-##Server Admin Commands
+## Server Admin Commands
 
-###$admin
+### $admin
 
 **say {text}** - Makes the bot say the included text in the current channel.
 
 **playing {text}** - Changes the playing message to the included text.
 
-###$set
+### $set
 
 **online** [_Alias: active, green_] - Sets the bots status to Online.
 
@@ -34,6 +34,6 @@
 **invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
 
 
-##Bot Owner Commands
+## Bot Owner Commands
 
 **None.**
