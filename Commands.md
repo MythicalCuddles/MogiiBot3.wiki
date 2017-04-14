@@ -25,13 +25,13 @@
 
 ### $set prefix
 
-**$set status online** [_Alias: active, green_] - Sets the bots status to Online.
+**$set status online** [_Alias (online): active, green_] - Sets the bots status to Online.
 
-**$set status donotdisturb** [_Alias: dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
+**$set status donotdisturb** [_Alias (donotdisturb): dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
 
-**$set status idle** [_Alias: afk, yellow_] - Sets the bots status to Idle.
+**$set status idle** [_Alias (idle): afk, yellow_] - Sets the bots status to Idle.
 
-**$set status invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
+**$set status invisible** [_Alias (invisible): hidden, offline, grey_] - Sets the bots status to Invisible.
 
 ### $send prefix
 
