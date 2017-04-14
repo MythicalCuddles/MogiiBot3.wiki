@@ -23,13 +23,13 @@
 
 ### $set
 
-**online** [_Alias: active, green_] - Sets the bots status to Online.
+**status online** [_Alias: active, green_] - Sets the bots status to Online.
 
-**donotdisturb** [_Alias: dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
+**status donotdisturb** [_Alias: dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
 
-**idle** [_Alias: afk, yellow_] - Sets the bots status to Idle.
+**status idle** [_Alias: afk, yellow_] - Sets the bots status to Idle.
 
-**invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
+**status invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
 
 
 ## Bot Owner Commands
