@@ -35,9 +35,9 @@
 
 ### $send prefix
 
-**$send channelmessage {id} {message} [_Alias (channelmessage): cmessage, channelmsg_] - Sends the specified channel id a specified message.
+**$send channelmessage {id} {message}** [_Alias (channelmessage): cmessage, channelmsg_] - Sends the specified channel id a specified message.
 
-**$send privatemessage {user} {message} [_Alias (privatemessage): pm, dm, directmessage_] - Sends the specified user a specified message.
+**$send privatemessage {user} {message}** [_Alias (privatemessage): pm, dm, directmessage_] - Sends the specified user a specified message.
 
 
 ## Bot Owner Commands
