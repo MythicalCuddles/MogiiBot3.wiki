@@ -15,21 +15,21 @@
 
 ## Server Admin Commands
 
-### $admin
+### $admin prefix
 
-**say {text}** - Makes the bot say the included text in the current channel.
+**$admin say {text}** - Makes the bot say the included text in the current channel.
 
-**playing {text}** - Changes the playing message to the included text.
+**$admin playing {text}** - Changes the playing message to the included text.
 
-### $set
+### $set prefix
 
-**status online** [_Alias: active, green_] - Sets the bots status to Online.
+**$set status online** [_Alias: active, green_] - Sets the bots status to Online.
 
-**status donotdisturb** [_Alias: dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
+**$set status donotdisturb** [_Alias: dnd, disturb, red_] - Sets the bots status to Do Not Disturb.
 
-**status idle** [_Alias: afk, yellow_] - Sets the bots status to Idle.
+**$set status idle** [_Alias: afk, yellow_] - Sets the bots status to Idle.
 
-**status invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
+**$set status invisible** [_Alias: hidden, offline, grey_] - Sets the bots status to Invisible.
 
 
 ## Bot Owner Commands
