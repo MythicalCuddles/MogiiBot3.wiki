@@ -6,8 +6,6 @@
 
 **$about** - Sends information about the bot, including up-time, different counters and other cool things!
 
-**$devteam** [_Alias: devs, developers, team, testers_] - Sends information about the developers and testers.
-
 **$hotlines** - Sends international helpline information and links.
 
 **$dice** - Rolls a 6 sided dice and lands on a value.
