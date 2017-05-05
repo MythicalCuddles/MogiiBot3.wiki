@@ -7,11 +7,11 @@ Commands are separated into different Modules.
 You can also run some commands in the Direct Messages to the bot. To do so, simply use command with no prefix.
 
 # Command List Legend
-_{} Shows mandatory parameters_
+_{ } Shows mandatory parameters_
 
-_[] Shows optional parameters_
+_[ ] Shows optional parameters_
 
-_() Shows aliases for the command_
+_( ) Shows aliases for the command_
 
 # User Modules
 ## Help Module
