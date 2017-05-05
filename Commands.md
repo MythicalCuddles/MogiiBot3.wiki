@@ -45,6 +45,8 @@ $setmcusername ($setminecraftusername, $mcreg, $mcregister) <minecraft username>
 
 $music _- Sends a link to a song set by the staff team._
 
+$suggest <message> _- Make a suggestion for the bot._
+
 ## Fun Module
 $dice _- Rolls a 6-sided dice and returns the number it lands on in chat._
 
