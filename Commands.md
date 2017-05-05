@@ -113,3 +113,25 @@ $deletevotelink <vote link id> _- Delete the vote link from the database._
 $setmusic <link> _- Sets the $music link._
 
 ## Set Module
+$set status online (online: active, green) _- Sets the bot's status to online._
+
+$set status donotdisturb (donotdisturb: dnd, disturb, red) _- Sets the bot's status to do not disturb._
+
+$set status idle (idle: afk, yellow) _- Sets the bot's status to idle._
+
+$set status invisible (invisible: hidden, offline, grey) _- Sets the bot's status to invisible._
+
+## Send Module
+$send channelmessage (channelmessage: cmessage, channelmsg) <channel id> <message> _- Sends a message to the channel specified._
+
+$send privatemessage (privatemessage: pm, dm, directmessage) <@user> <message> _- Sends a private message to the user specified._
+
+# Server Owner Modules
+## Server Owner Module
+No commands yet.
+
+# Bot Owner Modules
+## OwnerModule
+$prefix <prefix> _- Change the prefix on **ALL** of the commands._
+
+$setupdatabase _- Sets up the database, adding all the users to the database. **For setup and installation purposes only**!_
