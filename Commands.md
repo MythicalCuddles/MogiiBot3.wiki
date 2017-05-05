@@ -7,7 +7,7 @@ Commands are separated into different Modules.
 You can also run some commands in the Direct Messages to the bot. To do so, simply use command with no prefix.
 
 # Command List Legend
-_<> Shows mandatory parameters_
+_{} Shows mandatory parameters_
 
 _[] Shows optional parameters_
 
@@ -33,23 +33,23 @@ $minecraftip ($ip) _- Sends the Minecraft IP address into chat._
 $vote _- Sends the voting links for Minecraft into the chat._
 
 ## Public Module
-$hug <@user> _- Send a virtual hug to a friend!_
+$hug {@user} _- Send a virtual hug to a friend!_
 
-$setabout <about message> _- Set your about message that others can see._
+$setabout {about message} _- Set your about message that others can see._
 
 $about [@user] _- Sends the about information about the user into chat. If no user is specified, your about information is sent._
 
-$setpronouns <pronouns> _- Set your pronouns so that others can see them._
+$setpronouns {pronouns} _- Set your pronouns so that others can see them._
 
 $pronouns [@user] _- Sends the pronouns set by the user into the chat. If no user is specified, your pronouns are sent._
 
-$setmcusername ($setminecraftusername, $mcreg, $mcregister) <minecraft username> _- Assigns your Minecraft username with your Discord username._
+$setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username} _- Assigns your Minecraft username with your Discord username._
 
 $mcusername [@user] _- Gets the Minecraft username for the specified user. If no user is specified, your Minecraft username is returned._
 
 $music _- Sends a link to a song set by the staff team._
 
-$suggest <message> _- Make a suggestion for the bot._
+$suggest {message} _- Make a suggestion for the bot._
 
 ## Fun Module
 $dice _- Rolls a 6-sided dice and returns the number it lands on in chat._
@@ -82,41 +82,41 @@ $rule34gamble ($34gamble) _- Generates a random ID and returns an image from the
 
 # Admin Modules
 ## AdminModule
-$say <message> _- Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present._
+$say {message} _- Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present._
 
 $togglesenpai _- Toggles the $senpai command._
 
-$playing <message> _- Changes the playing message for the bot._
+$playing {message} _- Changes the playing message for the bot._
 
-$twitch ($streaming, $twitchstreaming) <twitch.tv link> <playing message> _- Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent._
+$twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} _- Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent._
 
-$welcome <@user> _- Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user._
+$welcome {@user} _- Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user._
 
-$forceabout <@user> <about description> _- Force change the about message for the user mentioned._
+$forceabout {@user} {about description} _- Force change the about message for the user mentioned._
 
-$forcepronouns <@user> <pronouns> _- Force change the pronouns for the user mentioned._
+$forcepronouns {@user} {pronouns} _- Force change the pronouns for the user mentioned._
 
-$forcecoins <@user> <coins> _- Force change the coin value for the user mentioned._
+$forcecoins {@user} {coins} _- Force change the coin value for the user mentioned._
 
-$awardcoins <@user> <coins> _- Award the mentioned user the specified amount of coins. An award message is also posted._
+$awardcoins {@user} {coins} _- Award the mentioned user the specified amount of coins. An award message is also posted._
 
-$setwelcome ($setwelcomemessage, $sw) <welcome message> _- Custom set the welcome message which is used to greet new users._
+$setwelcome ($setwelcomemessage, $sw) {welcome message} _- Custom set the welcome message which is used to greet new users._
 
-$testwelcome <@user> _- Replies to the channel the command was issued, testing the welcome message out with the mentioned user._
+$testwelcome {@user} _- Replies to the channel the command was issued, testing the welcome message out with the mentioned user._
 
-$addquote <quote> _- Add a quote to the database._
+$addquote {quote} _- Add a quote to the database._
 
 $listquotes _- Returns a list of the quotes along with the ID that the quote was assigned in the database._
 
-$deletequote <quote id> _- Delete the quote from the database._
+$deletequote {quote id} _- Delete the quote from the database._
 
-$addvotelink <link> _- Adds a $vote link to the database._
+$addvotelink {link} _- Adds a $vote link to the database._
 
 $listvotelinks _- Returns a list of the voting links along with the ID that the link was assigned in the database._
 
-$deletevotelink <vote link id> _- Delete the vote link from the database._
+$deletevotelink {vote link id} _- Delete the vote link from the database._
 
-$setmusic <link> _- Sets the $music link._
+$setmusic {link} _- Sets the $music link._
 
 ## Set Module
 $set status online (online: active, green) _- Sets the bot's status to online._
@@ -128,9 +128,9 @@ $set status idle (idle: afk, yellow) _- Sets the bot's status to idle._
 $set status invisible (invisible: hidden, offline, grey) _- Sets the bot's status to invisible._
 
 ## Send Module
-$send channelmessage (channelmessage: cmessage, channelmsg) <channel id> <message> _- Sends a message to the channel specified._
+$send channelmessage (channelmessage: cmessage, channelmsg) {channel id} {message} _- Sends a message to the channel specified._
 
-$send privatemessage (privatemessage: pm, dm, directmessage) <@user> <message> _- Sends a private message to the user specified._
+$send privatemessage (privatemessage: pm, dm, directmessage) {@user} {message} _- Sends a private message to the user specified._
 
 # Server Owner Modules
 ## Server Owner Module
@@ -138,6 +138,6 @@ No commands yet.
 
 # Bot Owner Modules
 ## OwnerModule
-$prefix <prefix> _- Change the prefix on **ALL** of the commands._
+$prefix {prefix} _- Change the prefix on **ALL** of the commands._
 
 $setupdatabase _- Sets up the database, adding all the users to the database. **For setup and installation purposes only**!_
