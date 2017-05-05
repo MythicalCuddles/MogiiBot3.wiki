@@ -43,6 +43,8 @@ $pronouns [@user] _- Sends the pronouns set by the user into the chat. If no use
 
 $setmcusername ($setminecraftusername, $mcreg, $mcregister) <minecraft username> _- Assigns your Minecraft username with your Discord username._
 
+$mcusername [@user] _- Gets the Minecraft username for the specified user. If no user is specified, your Minecraft username is returned._
+
 $music _- Sends a link to a song set by the staff team._
 
 $suggest <message> _- Make a suggestion for the bot._
