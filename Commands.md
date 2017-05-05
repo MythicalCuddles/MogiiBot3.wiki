@@ -1,3 +1,5 @@
+**Current Commands for Bot Version 1.11.3**
+
 Commands are separated into different Modules. 
 
 **Command Syntax:** $command _or_ @MogiiBot#1772 command.
