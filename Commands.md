@@ -112,15 +112,25 @@ $addquote {quote} _- Add a quote to the database._
 
 $listquotes _- Returns a list of the quotes along with the ID that the quote was assigned in the database._
 
+$editquote {quote id} {quote} _- Update a quote on the list._
+
 $deletequote {quote id} _- Delete the quote from the database._
 
 $addvotelink {link} _- Adds a $vote link to the database._
 
 $listvotelinks _- Returns a list of the voting links along with the ID that the link was assigned in the database._
 
+$editvotelink {vote link id} {link} _- Update a voting link on the list._
+
 $deletevotelink {vote link id} _- Delete the vote link from the database._
 
-$setmusic {link} _- Sets the $music link._
+$addmusiclink {link} _- Adds a $music link to the database._
+
+$listmusiclinks _- Returns a list of the music links along with the ID that the link was assigned in the database._
+
+$editmusiclink {music link id} {link} _- Update a music link on the list._
+
+$deletemusiclink {music link id} _- Delete the music link from the database._
 
 ## Set Module
 $set status online (online: active, green) _- Sets the bot's status to online._
