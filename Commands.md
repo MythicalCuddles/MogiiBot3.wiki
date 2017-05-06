@@ -32,6 +32,8 @@ $minecraftip ($ip) _- Sends the Minecraft IP address into chat._
 
 $vote _- Sends the voting links for Minecraft into the chat._
 
+$email _- Posts the email for MogiiCraft into chat._
+
 ## Public Module
 $hug {@user} _- Send a virtual hug to a friend!_
 
@@ -46,8 +48,6 @@ $pronouns [@user] _- Sends the pronouns set by the user into the chat. If no use
 $setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username} _- Assigns your Minecraft username with your Discord username._
 
 $mcusername [@user] _- Gets the Minecraft username for the specified user. If no user is specified, your Minecraft username is returned._
-
-$music _- Sends a link to a song set by the staff team._
 
 $suggest {message} _- Make a suggestion for the bot._
 
@@ -73,6 +73,10 @@ $noticeme _- Try your luck to see if Senpai will notice you. Notice Me Senpai!_
 $coins [@user] _- Returns the amount of coins the specified user has. If no user is specified, your coins are returned._
 
 $quote _- Get a random quote from the list set by the staff._
+
+$music _- Get a random link from the list set by the staff._
+
+$gitgud _- git gud._
 
 # NSFW Modules for NSFW Server Members
 **Warning: The following command(s) gather images from a website rated 18+! By issuing the command(s), you agree that you  are 18 years or older. I am not responsible for what you see or get from issuing these command(s).**
