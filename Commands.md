@@ -1,4 +1,4 @@
-**Current Commands for Bot Version 1.11.3**
+**Current Commands for Bot Version 1.11.5**
 
 Commands are separated into different Modules. 
 
