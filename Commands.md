@@ -43,11 +43,11 @@ $about [@user] _- Sends the about information about the user into chat. If no us
 
 $setpronouns {pronouns} _- Set your pronouns so that others can see them._
 
-$pronouns [@user] _- Sends the pronouns set by the user into the chat. If no user is specified, your pronouns are sent._
+$setname {name} _- Set your name so that others can see it._
+
+$setgender {gender} _- Set your gender so that others can know._
 
 $setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username} _- Assigns your Minecraft username with your Discord username._
-
-$mcusername [@user] _- Gets the Minecraft username for the specified user. If no user is specified, your Minecraft username is returned._
 
 $suggest {message} _- Make a suggestion for the bot._
 
@@ -96,12 +96,6 @@ $twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} _- But
 
 $welcome {@user} _- Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user._
 
-$forceabout {@user} {about description} _- Force change the about message for the user mentioned._
-
-$forcepronouns {@user} {pronouns} _- Force change the pronouns for the user mentioned._
-
-$forcecoins {@user} {coins} _- Force change the coin value for the user mentioned._
-
 $awardcoins {@user} {coins} _- Award the mentioned user the specified amount of coins. An award message is also posted._
 
 $setwelcome ($setwelcomemessage, $sw) {welcome message} _- Custom set the welcome message which is used to greet new users._
@@ -133,6 +127,19 @@ $editmusic {music link id} {link} _- Update a music link on the list._
 $deletemusic {music link id} _- Delete the music link from the database._
 
 $mclist _- Gets a list of all the Minecraft usernames that have been assigned to a Discord username._
+
+## Force Module
+$force about {@user} {about description} _- Force change the about message for the user mentioned._
+
+$force name {@user} {name} _- Force change the name message for the user mentioned._
+
+$force pronouns {@user} {pronouns} _- Force change the pronouns for the user mentioned._
+
+$force gender{@user} {gender} _- Force change the gender message for the user mentioned._
+
+$force minecraftusername {@user} {username} _- Force change the Minecraft username message for the user mentioned._
+
+$force coins {@user} {coins} _- Force change the coin value for the user mentioned._
 
 ## Set Module
 $set status online (online: active, green) _- Sets the bot's status to online._
