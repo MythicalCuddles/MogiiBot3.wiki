@@ -124,13 +124,15 @@ $editvotelink {vote link id} {link} _- Update a voting link on the list._
 
 $deletevotelink {vote link id} _- Delete the vote link from the database._
 
-$addmusiclink {link} _- Adds a $music link to the database._
+$addmusic {link} _- Adds a $music link to the database._
 
-$listmusiclinks _- Returns a list of the music links along with the ID that the link was assigned in the database._
+$listmusic _- Returns a list of the music links along with the ID that the link was assigned in the database._
 
-$editmusiclink {music link id} {link} _- Update a music link on the list._
+$editmusic {music link id} {link} _- Update a music link on the list._
 
-$deletemusiclink {music link id} _- Delete the music link from the database._
+$deletemusic {music link id} _- Delete the music link from the database._
+
+$mclist _- Gets a list of all the Minecraft usernames that have been assigned to a Discord username._
 
 ## Set Module
 $set status online (online: active, green) _- Sets the bot's status to online._
