@@ -1,4 +1,4 @@
-**Current Commands for Bot Version 1.11.5**
+**Current Commands for Bot Version 1.11.6**
 
 Commands are separated into different Modules. 
 
@@ -72,6 +72,8 @@ $noticeme _- Try your luck to see if Senpai will notice you. Notice Me Senpai!_
 
 $coins [@user] _- Returns the amount of coins the specified user has. If no user is specified, your coins are returned._
 
+$givecoins {@user} {coins} _- Share your coins with the specified user._
+
 $quote _- Get a random quote from the list set by the staff._
 
 $music _- Get a random link from the list set by the staff._
@@ -128,6 +130,8 @@ $deletemusic {music link id} _- Delete the music link from the database._
 
 $mclist _- Gets a list of all the Minecraft usernames that have been assigned to a Discord username._
 
+$toggleunknowncommand _- Toggle the "Unknown Command" message when the bot doesn't recognise the command typed._
+
 ## Force Module
 $force about {@user} {about description} _- Force change the about message for the user mentioned._
 
@@ -150,6 +154,8 @@ $set status idle (idle: afk, yellow) _- Sets the bot's status to idle._
 
 $set status invisible (invisible: hidden, offline, grey) _- Sets the bot's status to invisible._
 
+$set rule34 {value} _- Set the max gamble id for the rule 34 gamble game._
+
 ## Send Module
 $send channelmessage (channelmessage: cmessage, channelmsg) {channel id} {message} _- Sends a message to the channel specified._
 
@@ -164,3 +170,9 @@ No commands yet.
 $prefix {prefix} _- Change the prefix on **ALL** of the commands._
 
 $setupdatabase _- Sets up the database, adding all the users to the database. **For setup and installation purposes only**!_
+
+$botignore {@user} _- Toggle if the bot ignores the specified user._
+
+$setcointochipratio {value} _- Sets the amount of coins a single chip costs._
+
+$buychips {amount} _- IN DEVELOPMENT._
