@@ -15,7 +15,7 @@ _( ) Shows aliases for the command_
 
 # User Modules
 ## Help Module
-$help _- Sends a DM linking back to this WIKI page, containing a list of all the commands available._
+$help _- Sends a message linking back to this WIKI page, containing a list of all the commands available._
 
 $support [message] _- Sends a support message to the support team. Please only use it if you have any issues with the bot!_
 
