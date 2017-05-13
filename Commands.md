@@ -1,4 +1,4 @@
-**Current Commands for Bot Version 1.11.6**
+**Current Commands for Bot Version 1.11.7**
 
 Commands are separated into different Modules. 
 
@@ -80,6 +80,11 @@ $music _- Get a random link from the list set by the staff._
 
 $gitgud _- git gud._
 
+## Leaderboard Module
+$leaderboard coins _- Prints out the leader-board containing the top users with the most coins._
+
+$leaderboard chips _- Prints out the leader-board containing the top users with the most chips._
+
 # NSFW Modules for NSFW Server Members
 **Warning: The following command(s) gather images from a website rated 18+! By issuing the command(s), you agree that you  are 18 years or older. I am not responsible for what you see or get from issuing these command(s).**
 
@@ -155,6 +160,8 @@ $set status idle (idle: afk, yellow) _- Sets the bot's status to idle._
 $set status invisible (invisible: hidden, offline, grey) _- Sets the bot's status to invisible._
 
 $set rule34 {value} _- Set the max gamble id for the rule 34 gamble game._
+
+$set leaderboardamount {value} _- Set the amount of users that appear in the leader-boards._
 
 ## Send Module
 $send channelmessage (channelmessage: cmessage, channelmsg) {channel id} {message} _- Sends a message to the channel specified._
