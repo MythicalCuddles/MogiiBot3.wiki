@@ -1,5 +1,6 @@
-# MogiiBot Changelog - **Version 1.13.0.15517**
+Started to make a change-log when Version 1.13 was released, therefore the earliest change-log will be for Version 1.13
 
+# MogiiBot Change-log - **Version 1.13.0.15517**
 
 * Added $togglequotes to allow a staff member to toggle the $quote command.
 
