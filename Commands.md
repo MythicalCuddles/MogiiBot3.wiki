@@ -97,6 +97,8 @@ $say {message} _- Echos the message back into the channel, making the author the
 
 $togglesenpai _- Toggles the $senpai command._
 
+$togglequotes _- Toggles the $quote command._
+
 $playing {message} _- Changes the playing message for the bot._
 
 $twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} _- Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent._
@@ -104,6 +106,8 @@ $twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} _- But
 $welcome {@user} _- Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user._
 
 $awardcoins {@user} {coins} _- Award the mentioned user the specified amount of coins. An award message is also posted._
+
+$finecoins {@user} {coins} _- Fine the mentioned user the specified amount of coins. A fine message is also posted._
 
 $setwelcome ($setwelcomemessage, $sw) {welcome message} _- Custom set the welcome message which is used to greet new users._
 
