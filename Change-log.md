@@ -24,6 +24,8 @@ Started to make a change-log when Version 1.13 was released, therefore the earli
 
 * Added variables within the Music Handler to allow it to be formatted similarly to the quotes command. For future improvements. 
 
+* Updated the $approve link to fix the embed issue when the command was issued.
+
 
 # MogiiBot Change-log - **Version 1.13.0.15517**
 
