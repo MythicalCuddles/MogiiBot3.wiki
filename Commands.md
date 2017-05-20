@@ -52,7 +52,9 @@ $setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username}
 $suggest {message} _- Make a suggestion for the bot._
 
 ## Fun Module
-$dice _- Rolls a 6-sided dice and returns the number it lands on in chat._
+$dice [Amount of Sides] _- Rolls a value-sided dice and returns the number it lands on in chat. 6 sides are used if no value is entered._
+
+$dice20 ($d20) _- Rolls a 20-sided dice and returns the number it lands on in chat._
 
 $flipcoin ($flip, $tosscoin, $coinflip) _- Flips a coin, returning the landed state whether it is heads or tails._
 
@@ -186,4 +188,29 @@ $botignore {@user} _- Toggle if the bot ignores the specified user._
 
 $setcointochipratio {value} _- Sets the amount of coins a single chip costs._
 
+$setchiptocoinratio {value} _- Sets the amount of coins a single chip sells for._
+
 $buychips {amount} _- IN DEVELOPMENT._
+
+## ConfigModule
+$setconfig {command} {ulong value}
+
+Commands include:
+
+nsfwserverid _- Set the NSFW Server ID._
+
+rule34gamblechannelid _- Set the Channel ID for the Rule34 Game._
+
+mogiicraftserverid _- Set the Main Server ID._
+
+welcomechannelid _- Sets the Channel ID for the Welcome Channel._
+
+logchannelid _- Sets the Channel ID for the Main Server Log._
+
+minecraftchannelid _- Sets the Channel ID for the MineCraft related chat._
+
+supportchannelid _- Set the Channel ID for the support messages to be forwarded to._
+
+suggestchannelid _- Set the Channel ID for the suggest messages to be forwarded to._
+
+ownerlogchannelid _- Sets the Channel ID for the Backup Log._
