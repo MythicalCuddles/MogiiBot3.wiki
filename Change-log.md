@@ -1,5 +1,30 @@
 Started to make a change-log when Version 1.13 was released, therefore the earliest change-log will be for Version 1.13
 
+# MogiiBot Change-log - **Version 1.14.0.20517**
+
+* Added config string ChangelogLink to link to the changelog.
+
+* Added config option PostedLastMonth to be used in the future.
+
+* Added a Dictionary for Reactions to be used in future polls.
+
+* Added an extension to fix the issue with the C# Random Class.
+
+* Fixed an issue with the $twitch command which allowed staff to input a twitch link without proper formatting. To come back to in the future for improvements.
+
+* Twitch command messages now get deleted when the bot has preformed the command.
+
+* Added a class to handle the configuration variables that were not editable.
+
+* Changed $dice to allow the user to input the amount of sides they wish to have. The default is 6.
+
+* Added $dice20 for the user to be able to roll a 20-sided dice.
+
+* Changed $dice, $dice20 and $flipcoin to be using the new extension added to fix the Random Class.
+
+* Added variables within the Music Handler to allow it to be formatted similarly to the quotes command. For future improvements. 
+
+
 # MogiiBot Change-log - **Version 1.13.0.15517**
 
 * Added $togglequotes to allow a staff member to toggle the $quote command.
