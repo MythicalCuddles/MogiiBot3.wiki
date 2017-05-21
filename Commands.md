@@ -52,7 +52,7 @@ $setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username}
 $suggest {message} _- Make a suggestion for the bot._
 
 ## Fun Module
-$dice [Amount of Sides] _- Rolls a value-sided dice and returns the number it lands on in chat. 6 sides are used if no value is entered._
+$dice [Amount of dice to roll] _- Rolls x amount of 6-sided dice and returns the number it lands on in chat. 1 dice is rolled if no value is entered._
 
 $dice20 ($d20) _- Rolls a 20-sided dice and returns the number it lands on in chat._
 
@@ -63,6 +63,8 @@ $approve _- Sends an image into the chat showing that Harold Approves._
 $nice _- NOICE image is sent._
 
 $hehe _- Hehe!_
+
+$disagree _- Disagree image is sent._
 
 $why _- y tho_
 
@@ -191,6 +193,14 @@ $setcointochipratio {value} _- Sets the amount of coins a single chip costs._
 $setchiptocoinratio {value} _- Sets the amount of coins a single chip sells for._
 
 $buychips {amount} _- IN DEVELOPMENT._
+
+$addteammember {@user} _- Add the user to the Development and Management team._
+
+$removeteammember {@user} _- Remove the user from the Development and Management team._
+
+$addmythicalcuddlesmember {@user} _- Add the user to the MythicalCuddles team._
+
+$removemythicalcuddlesmember {@user} _- Remove the user from the MythicalCuddles team._
 
 ## ConfigModule
 $setconfig {command} {ulong value}
