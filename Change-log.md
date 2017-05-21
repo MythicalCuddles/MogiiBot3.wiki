@@ -1,5 +1,24 @@
 Started to make a change-log when Version 1.13 was released, therefore the earliest change-log will be for Version 1.13
 
+# MogiiBot Change-log - **Version 1.15.0.21517**
+
+* Added ServerMod to the permissions list. For future use.
+
+* Added a new method in the extension class for games.
+
+* Fixed an issue with $force commands where a response was not given to the current channel.
+
+* Bot Owner commands added to spice up $about.
+
+* Changed $dice to now roll x amount of 6-sided dice inputted by the user.
+
+* Added $disagree
+
+* Added an alias for $givecoins so users can now just use $pay.
+
+* Fixed an issue where the bot would get coins for posting messages.
+
+
 # MogiiBot Change-log - **Version 1.14.0.20517**
 
 * Added config string ChangelogLink to link to the changelog.
