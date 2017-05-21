@@ -1,4 +1,4 @@
-**Current Commands for Bot Version 1.14.0.20517**
+**Current Commands for Bot Version 1.16.2.21517**
 
 Commands are separated into different Modules. 
 
@@ -28,6 +28,8 @@ $poll _- Sends the poll link users are asked to fill out first time joining._
 
 $website _- Sends a link to the forums._
 
+$currentvalue _- View the current value for buying and selling chips._
+
 $minecraftip ($ip) _- Sends the Minecraft IP address into chat._
 
 $vote _- Sends the voting links for Minecraft into the chat._
@@ -48,6 +50,14 @@ $setname {name} _- Set your name so that others can see it._
 $setgender {gender} _- Set your gender so that others can know._
 
 $setmcusername ($setminecraftusername, $mcreg, $mcregister) {minecraft username} _- Assigns your Minecraft username with your Discord username._
+
+$setxbox {gamertag} _- Assign your Xbox Gamertag with your Discord username._
+
+$setpsn {psn} _- Assign your PSN with your Discord username._
+
+$setnintendoid {id} _- Assign your Nintendo ID with your Discord username._
+
+$setsteam {steam id} _- Assign your Steam ID with your Discord username._
 
 $suggest {message} _- Make a suggestion for the bot._
 
@@ -88,6 +98,13 @@ $gitgud _- git gud._
 $leaderboard coins _- Prints out the leader-board containing the top users with the most coins._
 
 $leaderboard chips _- Prints out the leader-board containing the top users with the most chips._
+
+## Gamble Module
+$buychips {chip amount} _- Buy the specified amount of chips._
+
+$sellchips {chip amount} _- Sell the specified amount of chips._
+
+$buyslots {amount of chips to use} _- Play the slots game with the specified amount of chips._
 
 # NSFW Modules for NSFW Server Members
 **Warning: The following command(s) gather images from a website rated 18+! By issuing the command(s), you agree that you  are 18 years or older. I am not responsible for what you see or get from issuing these command(s).**
@@ -158,6 +175,14 @@ $force minecraftusername {@user} {username} _- Force change the Minecraft userna
 
 $force coins {@user} {coins} _- Force change the coin value for the user mentioned._
 
+$force xboxgamertag {@user} {gamertag} _- Force change the xbox gamertag for the user mentioned._
+
+$force psn {@user} {netword name} _- Force change the psn for the user mentioned._
+
+$force nintendoid {@user} {nintendoid} _- Force change the nintendo id for the user mentioned._
+
+$force steamid {@user} {steamid} _- Force change the steamid for the user mentioned._
+
 ## Set Module
 $set status online (online: active, green) _- Sets the bot's status to online._
 
@@ -191,8 +216,6 @@ $botignore {@user} _- Toggle if the bot ignores the specified user._
 $setcointochipratio {value} _- Sets the amount of coins a single chip costs._
 
 $setchiptocoinratio {value} _- Sets the amount of coins a single chip sells for._
-
-$buychips {amount} _- IN DEVELOPMENT._
 
 $addteammember {@user} _- Add the user to the Development and Management team._
 
