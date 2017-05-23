@@ -1,5 +1,20 @@
 Started to make a change-log when Version 1.13 was released, therefore the earliest change-log will be for Version 1.13
 
+# MogiiBot Change-log - **Version 1.16.2.21517**
+
+* Added more socials to $about including Xbox and PSN usernames, Nintendo ID and Steam ID.
+
+* Changed $buychips to be a user command. Users can $buychips to buy a specified amount of chips to play games with.
+
+* Added $sellchips to allow users to sell their chips that they have or won in games.
+
+* Added $buyslots as a game that users can play. Match two emotes in the middle row to 
+
+* Added $currentvalue to allow users to see the current exchange rate for coins and chips.
+
+* Added social commands to allow users to add more information about their accounts - $setxbox, $setpsn, $setnintendoid, $setsteam
+
+
 # MogiiBot Change-log - **Version 1.15.0.21517**
 
 * Added ServerMod to the permissions list. For future use.
