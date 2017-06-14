@@ -32,6 +32,8 @@ $setwelcome ($setwelcomemessage, $sw) {welcome message} - Custom set the welcome
 
 $testwelcome {@user} - Replies to the channel the command was issued, testing the welcome message out with the mentioned user.
 
+$listtransactions - Shows a list of all the transactions made.
+
 $addquote {quote} - Add a quote to the database.
 
 $listquotes - Returns a list of the quotes along with the ID that the quote was assigned in the database.
