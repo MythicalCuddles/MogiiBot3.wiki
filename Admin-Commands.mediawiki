@@ -1,4 +1,4 @@
-= About the Command Format =
+== About the Command Format ==
 '''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
 
 ; { } 
@@ -10,7 +10,7 @@
 ; ( )
 : Shows aliases for the command
 
-= Admin Module =
+== Admin Module ==
 
 $say {message} - Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present.
 
@@ -70,7 +70,7 @@ $deletemusic {music link id} - Delete the music link from the database.
 
 $mclist - Gets a list of all the Minecraft usernames that have been assigned to a Discord username.
 
-= Force Module =
+== Force Module ==
 
 $force about {@user} {about description} - Force change the about message for the user mentioned.
 
@@ -92,7 +92,7 @@ $force nintendoid {@user} {nintendoid} - Force change the nintendo id for the us
 
 $force steamid {@user} {steamid} - Force change the steamid for the user mentioned.
 
-= Set Module =
+== Set Module ==
 
 $set status online (online: active, green) - Sets the bot's status to online.
 
@@ -106,7 +106,7 @@ $set rule34 {value} - Set the max gamble id for the rule 34 gamble game.
 
 $set leaderboardamount {value} - Set the amount of users that appear in the leader-boards.
 
-= Send Module =
+== Send Module ==
 
 ; $send channelmessage {channel id} {message} 
 : '''Alias:''' ''channelmessage:'' cmessage, channelmsg
