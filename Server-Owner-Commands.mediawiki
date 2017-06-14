@@ -12,4 +12,5 @@
 
 = Server Owner Module =
 
-''No commands yet.''
+; $prefix {prefix}
+: Customise the prefix the bot uses for the guild.
