@@ -18,6 +18,8 @@ $togglesenpai - Toggles the $senpai command.
 
 $togglequotes - Toggles the $quote command.
 
+$toggleunknowncommand - Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
+
 $playing {message} - Changes the playing message for the bot.
 
 $twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} - Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
@@ -42,6 +44,14 @@ $editquote {quote id} {quote} - Update a quote on the list.
 
 $deletequote {quote id} - Delete the quote from the database.
 
+$listrequestquotes - Returns a list of request quotes along with the ID that the quote was assigned in the database.
+
+$acceptquote {quote id} - Accepts the quote and adds it to the quote list.
+
+$denyquote {quote id} - Denies the quote and removes it from the request quote list
+
+$quoteprice - Returns the price that requesting a quote costs.
+
 $addvotelink {link} - Adds a $vote link to the database.
 
 $listvotelinks - Returns a list of the voting links along with the ID that the link was assigned in the database.
@@ -59,8 +69,6 @@ $editmusic {music link id} {link} - Update a music link on the list.
 $deletemusic {music link id} - Delete the music link from the database.
 
 $mclist - Gets a list of all the Minecraft usernames that have been assigned to a Discord username.
-
-$toggleunknowncommand - Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
 
 = Force Module =
 
