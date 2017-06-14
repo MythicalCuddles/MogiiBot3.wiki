@@ -1,4 +1,4 @@
-= About the Command Format =
+== About the Command Format ==
 '''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
 
 ; { } 
