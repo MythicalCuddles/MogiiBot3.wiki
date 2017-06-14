@@ -1,4 +1,4 @@
-= About the Command Format =
+== About the Command Format ==
 '''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
 
 ; { } 
@@ -10,7 +10,7 @@
 ; ( )
 : Shows aliases for the command
 
-= Owner Module =
+== Owner Module ==
 
 $setupdatabase - Sets up the database, adding all the users to the database. For setup and installation purposes only!
 
@@ -22,7 +22,7 @@ $editfooter {@user} {footer message} - Customise the footer message for the spec
 
 $botignore {@user} - Toggle if the bot ignores the specified user.
 
-= Config Module =
+== Config Module ==
 
 $setconfig {command} {ulong value}
 
