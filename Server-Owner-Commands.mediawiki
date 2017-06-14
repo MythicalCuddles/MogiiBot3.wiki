@@ -1,0 +1,15 @@
+== About the Command Format ==
+'''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
+
+; { } 
+: Shows mandatory parameters
+
+; [ ]
+: Shows optional parameters
+
+; ( )
+: Shows aliases for the command
+
+== Server Owner Module ==
+
+''No commands yet.''
