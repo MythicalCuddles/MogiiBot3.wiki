@@ -12,15 +12,20 @@
 
 == Owner Module ==
 
-$setupdatabase - Sets up the database, adding all the users to the database. For setup and installation purposes only!
+; $setupdatabase 
+: Sets up the database, adding all the users to the database. For setup and installation purposes only!
 
-$addteammember {@user} - Add the user to the Development team.
+; $addteammember {@user} 
+: Add the user to the Development team.
 
-$removeteammember {@user} - Remove the user from the Development team.
+; $removeteammember {@user} 
+: Remove the user from the Development team.
 
-$editfooter {@user} {footer message} - Customise the footer message for the specified user.
+; $editfooter {@user} {footer message} 
+: Customise the footer message for the specified user.
 
-$botignore {@user} - Toggle if the bot ignores the specified user.
+; $botignore {@user} 
+: Toggle if the bot ignores the specified user.
 
 == Config Module ==
 
