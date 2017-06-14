@@ -1,0 +1,160 @@
+== About the Command Format ==
+'''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
+
+; { } 
+: Shows mandatory parameters
+
+; [ ]
+: Shows optional parameters
+
+; ( )
+: Shows aliases for the command
+
+== Help Module ==
+
+; $help
+: Sends a message linking back to this WIKI page, containing a list of all the commands available.
+
+; $support [message]
+: Sends a support message to the support team. Please only use it if you have any issues with the bot!
+
+== Info Module ==
+
+; $stats 
+: Returns some statistics about the bot.
+
+; $hotlines 
+: Sends links containing suicide prevention hotlines into the chat the command was issued.
+
+; $poll 
+: Sends the poll link users are asked to fill out first time joining.
+
+; $website 
+: Sends a link to the forums.
+
+; $currentvalue 
+: View the current value for buying and selling chips.
+
+; $minecraftip ($ip) 
+: Sends the Minecraft IP address into chat.
+
+; $vote 
+: Sends the voting links for Minecraft into the chat.
+
+; $email 
+: Posts the email for MogiiCraft into chat.
+
+== Public Module ==
+
+; $hug {@user} 
+: Send a virtual hug to a friend!
+
+; $setabout {about message} 
+: Set your about message that others can see.
+
+; $setaboutrgb {r value} {g value} {b value}
+: Custom set the color of your about embed. You can find RGB values for colors here: http://www.colorhexa.com/
+
+; $about [@user] 
+: Sends the about information about the user into chat. If no user is specified, your about information is sent.
+
+; $setpronouns {pronouns} 
+: Set your pronouns so that others can see them.
+
+; $setname {name} 
+: Set your name so that others can see it.
+
+; $setgender {gender} 
+: Set your gender so that others can know.
+
+; $setmcusername {minecraft username}
+: '''Alias:''' $setminecraftusername, $mcreg, $mcregister 
+: Assigns your Minecraft username with your Discord username.
+
+; $setxbox {gamertag} 
+: Assign your Xbox Gamertag with your Discord username.
+
+; $setpsn {psn} 
+: Assign your PSN with your Discord username.
+
+; $setnintendoid {id} 
+: Assign your Nintendo ID with your Discord username.
+
+; $setsteam {steam id} 
+: Assign your Steam ID with your Discord username.
+
+; $suggest {message}
+: Make a suggestion for the bot.
+
+== Fun Module ==
+
+; $dice [Amount of dice to roll] 
+: Rolls x amount of 6-sided dice and returns the number it lands on in chat.
+: 1 dice is rolled if no value is entered.
+
+; $dice20 ($d20) 
+: Rolls a 20-sided dice and returns the number it lands on in chat.
+
+; $flipcoin 
+: '''Alias:''' $flip, $tosscoin, $coinflip 
+: Flips a coin, returning the landed state whether it is heads or tails.
+
+; $approve 
+: Sends an image into the chat showing that Harold Approves.
+
+; $nice 
+: NOICE image is sent.
+
+; $hehe
+: Hehe!
+
+; $disagree 
+: Disagree image is sent.
+
+; $why 
+: y tho
+
+; $groot 
+: Sends an image of baby Groot dancing.
+
+; $answer 
+: '''Alias:''' $question
+: The answer to life, the universe and everything.
+
+; $noticeme
+: Try your luck to see if Senpai will notice you. Notice Me Senpai!
+
+; $coins [@user] 
+: Returns the amount of coins the specified user has. 
+: If no user is specified, your coins are returned.
+
+; $givecoins {@user} {coins} 
+: Share your coins with the specified user.
+
+; $quote 
+: Get a random quote from the list set by the staff.
+
+; $music 
+: Get a random link from the list set by the staff.
+
+; $gitgud 
+: git gud.
+
+== Leaderboard Module ==
+
+; $leaderboard coins 
+: Prints out the leader-board containing the top users with the most coins.
+
+; $leaderboard chips 
+: Prints out the leader-board containing the top users with the most chips.
+
+== Gamble Module ==
+
+; $buychips {chip amount} 
+: Buy the specified amount of chips.
+
+; $sellchips {chip amount} 
+: Sell the specified amount of chips.
+
+; $buyslots {amount of chips to use} 
+: Play the slots game with the specified amount of chips.
