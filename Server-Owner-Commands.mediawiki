@@ -1,4 +1,4 @@
-= About the Command Format =
+== About the Command Format ==
 '''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
 
 ; { } 
@@ -10,7 +10,7 @@
 ; ( )
 : Shows aliases for the command
 
-= Server Owner Module =
+== Server Owner Module ==
 
 ; $prefix {prefix}
 : Customise the prefix the bot uses for the guild.
