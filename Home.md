@@ -1,2 +1,2 @@
-[![mogiibot0](http://imgur.com/HjSr9wF)](https://github.com/MythicalCuddles/MogiiBot3/wiki)
-[![mogiibot1](http://imgur.com/LCzc6vk)](https://github.com/MythicalCuddles/MogiiBot3/wiki/Commands)
+[![mogiibot0](http://i.imgur.com/HjSr9wF.png)](https://github.com/MythicalCuddles/MogiiBot3/wiki)
+[![mogiibot1](http://i.imgur.com/LCzc6vk.png)](https://github.com/MythicalCuddles/MogiiBot3/wiki/Commands)
