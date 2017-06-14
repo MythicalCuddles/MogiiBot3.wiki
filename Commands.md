@@ -13,9 +13,6 @@ _[ ] Shows optional parameters_
 
 _( ) Shows aliases for the command_
 
-# Module Legend
-1. [Jump to: User Modules](#User-Modules)
-
 # User Modules
 ## Help Module
 $help _- Sends a message linking back to this WIKI page, containing a list of all the commands available._
