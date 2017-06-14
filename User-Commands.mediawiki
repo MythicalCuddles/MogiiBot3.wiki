@@ -32,17 +32,14 @@
 ; $website 
 : Sends a link to the forums.
 
-; $currentvalue 
-: View the current value for buying and selling chips.
-
 ; $minecraftip ($ip) 
 : Sends the Minecraft IP address into chat.
 
-; $vote 
-: Sends the voting links for Minecraft into the chat.
-
 ; $email 
 : Posts the email for MogiiCraft into chat.
+
+; $vote 
+: Sends the voting links for Minecraft into the chat.
 
 == Public Module ==
 
@@ -61,12 +58,6 @@
 ; $setpronouns {pronouns} 
 : Set your pronouns so that others can see them.
 
-; $setname {name} 
-: Set your name so that others can see it.
-
-; $setgender {gender} 
-: Set your gender so that others can know.
-
 ; $setmcusername {minecraft username}
 : '''Alias:''' $setminecraftusername, $mcreg, $mcregister 
 : Assigns your Minecraft username with your Discord username.
@@ -82,6 +73,12 @@
 
 ; $setsteam {steam id} 
 : Assign your Steam ID with your Discord username.
+
+; $setname {name} 
+: Set your name so that others can see it.
+
+; $setgender {gender} 
+: Set your gender so that others can know.
 
 ; $suggest {message}
 : Make a suggestion for the bot.
@@ -111,6 +108,12 @@
 ; $disagree 
 : Disagree image is sent.
 
+; $hehe
+: hehe
+
+; $gitgud 
+: git gud.
+
 ; $why 
 : y tho
 
@@ -124,6 +127,10 @@
 ; $noticeme
 : Try your luck to see if Senpai will notice you. Notice Me Senpai!
 
+; $wallet
+: '''Alias:''' $purse, $balance, $bal
+: Check how many coins you have.
+
 ; $coins [@user] 
 : Returns the amount of coins the specified user has. 
 : If no user is specified, your coins are returned.
@@ -134,27 +141,26 @@
 ; $quote 
 : Get a random quote from the list set by the staff.
 
+; $buyquote {quote}
+: Buy yourself your own quote for a price. '''All quotes will need to be approved by a Guild Administrator.'''
+
 ; $music 
 : Get a random link from the list set by the staff.
-
-; $gitgud 
-: git gud.
 
 == Leaderboard Module ==
 
 ; $leaderboard coins 
 : Prints out the leader-board containing the top users with the most coins.
 
-; $leaderboard chips 
-: Prints out the leader-board containing the top users with the most chips.
+== Slots Game Module ==
 
-== Gamble Module ==
+; $buyslots {amount of coins to use} 
+: Play the slots game with the specified amount of coins.
 
-; $buychips {chip amount} 
-: Buy the specified amount of chips.
+== Higher Lower Game Module ==
 
-; $sellchips {chip amount} 
-: Sell the specified amount of chips.
+; $higher {amount of coins to use}
+: Bet coins against the bot to roll dice. You win your bet if your number is higher than the bot's number.
 
-; $buyslots {amount of chips to use} 
-: Play the slots game with the specified amount of chips.
+; $lower {amount of coins to use}
+: Bet coins against the bot to roll dice. You win your bet if your number is lower than the bot's number.
