@@ -12,99 +12,150 @@
 
 == Admin Module ==
 
-$say {message} - Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present.
+; $say {message} 
+: Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present.
 
-$togglesenpai - Toggles the $senpai command.
+; $togglesenpai 
+: Toggles the $senpai command.
 
-$togglequotes - Toggles the $quote command.
+; $togglequotes 
+: Toggles the $quote command.
 
-$toggleunknowncommand - Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
+; $toggleunknowncommand 
+: Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
 
-$playing {message} - Changes the playing message for the bot.
+; $playing {message} 
+: Changes the playing message for the bot.
 
-$twitch ($streaming, $twitchstreaming) {twitch.tv link} {playing message} - Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
+; $twitch {twitch.tv link} {playing message} 
+: '''Alias:''' $streaming, $twitchstreaming
+: Buts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
 
-$welcome {@user} - Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user.
+; $welcome {@user} 
+: Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user.
 
-$awardcoins {@user} {coins} - Award the mentioned user the specified amount of coins. An award message is also posted.
+; $awardcoins {@user} {coins} 
+: Award the mentioned user the specified amount of coins. An award message is also posted.
 
-$finecoins {@user} {coins} - Fine the mentioned user the specified amount of coins. A fine message is also posted.
+; $finecoins {@user} {coins} 
+: Fine the mentioned user the specified amount of coins. A fine message is also posted.
 
-$setwelcome ($setwelcomemessage, $sw) {welcome message} - Custom set the welcome message which is used to greet new users.
+; $setwelcome {welcome message}
+: '''Alias:''' $setwelcomemessage, $sw
+: Custom set the welcome message which is used to greet new users.
 
-$testwelcome {@user} - Replies to the channel the command was issued, testing the welcome message out with the mentioned user.
+; $testwelcome {@user} 
+: Replies to the channel the command was issued, testing the welcome message out with the mentioned user.
 
-$listtransactions - Shows a list of all the transactions made.
+; $listtransactions 
+: Shows a list of all the transactions made.
 
-$addquote {quote} - Add a quote to the database.
+; $addquote {quote} 
+: Add a quote to the database.
 
-$listquotes - Returns a list of the quotes along with the ID that the quote was assigned in the database.
+; $listquotes 
+: Returns a list of the quotes along with the ID that the quote was assigned in the database.
 
-$editquote {quote id} {quote} - Update a quote on the list.
+; $editquote {quote id} {quote} 
+: Update a quote on the list.
 
-$deletequote {quote id} - Delete the quote from the database.
+; $deletequote {quote id} 
+: Delete the quote from the database.
 
-$listrequestquotes - Returns a list of request quotes along with the ID that the quote was assigned in the database.
+; $listrequestquotes 
+: Returns a list of request quotes along with the ID that the quote was assigned in the database.
 
-$acceptquote {quote id} - Accepts the quote and adds it to the quote list.
+; $acceptquote {quote id} 
+: Accepts the quote and adds it to the quote list.
 
-$denyquote {quote id} - Denies the quote and removes it from the request quote list
+; $denyquote {quote id} 
+: Denies the quote and removes it from the request quote list
 
-$quoteprice - Returns the price that requesting a quote costs.
+; $quoteprice 
+: Returns the price that requesting a quote costs.
 
-$addvotelink {link} - Adds a $vote link to the database.
+; $addvotelink {link} 
+: Adds a $vote link to the database.
 
-$listvotelinks - Returns a list of the voting links along with the ID that the link was assigned in the database.
+; $listvotelinks 
+: Returns a list of the voting links along with the ID that the link was assigned in the database.
 
-$editvotelink {vote link id} {link} - Update a voting link on the list.
+; $editvotelink {vote link id} {link} 
+: Update a voting link on the list.
 
-$deletevotelink {vote link id} - Delete the vote link from the database.
+; $deletevotelink {vote link id} 
+: Delete the vote link from the database.
 
-$addmusic {link} - Adds a $music link to the database.
+; $addmusic {link} 
+: Adds a $music link to the database.
 
-$listmusic - Returns a list of the music links along with the ID that the link was assigned in the database.
+; $listmusic 
+: Returns a list of the music links along with the ID that the link was assigned in the database.
 
-$editmusic {music link id} {link} - Update a music link on the list.
+; $editmusic {music link id} {link} 
+: Update a music link on the list.
 
-$deletemusic {music link id} - Delete the music link from the database.
+; $deletemusic {music link id} 
+: Delete the music link from the database.
 
-$mclist - Gets a list of all the Minecraft usernames that have been assigned to a Discord username.
+; $mclist 
+: Gets a list of all the Minecraft usernames that have been assigned to a Discord username.
 
 == Force Module ==
 
-$force about {@user} {about description} - Force change the about message for the user mentioned.
+; $force about {@user} {about description} 
+: Force change the about message for the user mentioned.
 
-$force name {@user} {name} - Force change the name message for the user mentioned.
+; $force name {@user} {name} 
+: Force change the name message for the user mentioned.
 
-$force pronouns {@user} {pronouns} - Force change the pronouns for the user mentioned.
+; $force pronouns {@user} {pronouns} 
+: Force change the pronouns for the user mentioned.
 
-$force gender{@user} {gender} - Force change the gender message for the user mentioned.
+; $force gender{@user} {gender} 
+: Force change the gender message for the user mentioned.
 
-$force minecraftusername {@user} {username} - Force change the Minecraft username message for the user mentioned.
+; $force minecraftusername {@user} {username} 
+: Force change the Minecraft username message for the user mentioned.
 
-$force coins {@user} {coins} - Force change the coin value for the user mentioned.
+; $force coins {@user} {coins} 
+: Force change the coin value for the user mentioned.
 
-$force xboxgamertag {@user} {gamertag} - Force change the xbox gamertag for the user mentioned.
+; $force xboxgamertag {@user} {gamertag} 
+: Force change the xbox gamertag for the user mentioned.
 
-$force psn {@user} {netword name} - Force change the psn for the user mentioned.
+; $force psn {@user} {netword name} 
+: Force change the psn for the user mentioned.
 
-$force nintendoid {@user} {nintendoid} - Force change the nintendo id for the user mentioned.
+; $force nintendoid {@user} {nintendoid} 
+: Force change the nintendo id for the user mentioned.
 
-$force steamid {@user} {steamid} - Force change the steamid for the user mentioned.
+; $force steamid {@user} {steamid} 
+: Force change the steamid for the user mentioned.
 
 == Set Module ==
 
-$set status online (online: active, green) - Sets the bot's status to online.
+; $set status online 
+: '''Alias:''' ''online:'' active, green
+: Sets the bot's status to online.
 
-$set status donotdisturb (donotdisturb: dnd, disturb, red) - Sets the bot's status to do not disturb.
+; $set status donotdisturb 
+: '''Alias:''' ''donotdisturb:'' dnd, disturb, red
+: Sets the bot's status to do not disturb.
 
-$set status idle (idle: afk, yellow) - Sets the bot's status to idle.
+; $set status idle 
+: '''Alias:''' ''idle:'' afk, yellow
+: Sets the bot's status to idle.
 
-$set status invisible (invisible: hidden, offline, grey) - Sets the bot's status to invisible.
+; $set status invisible 
+: '''Alias:''' ''invisible:'' hidden, offline, grey 
+: Sets the bot's status to invisible.
 
-$set rule34 {value} - Set the max gamble id for the rule 34 gamble game.
+; $set rule34 {value} 
+: Set the max gamble id for the rule 34 gamble game.
 
-$set leaderboardamount {value} - Set the amount of users that appear in the leader-boards.
+; $set leaderboardamount {value} 
+: Set the amount of users that appear in the leader-boards.
 
 == Send Module ==
 
