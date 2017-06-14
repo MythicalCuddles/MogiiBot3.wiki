@@ -10,7 +10,7 @@
 ; ( )
 : Shows aliases for the command
 
-= Help Module =
+== Help Module ==
 
 ; $help
 : Sends a message linking back to this WIKI page, containing a list of all the commands available.
@@ -18,7 +18,7 @@
 ; $support [message]
 : Sends a support message to the support team. Please only use it if you have any issues with the bot!
 
-= Info Module =
+== Info Module ==
 
 ; $stats 
 : Returns some statistics about the bot.
@@ -44,7 +44,7 @@
 ; $email 
 : Posts the email for MogiiCraft into chat.
 
-= Public Module =
+== Public Module ==
 
 ; $hug {@user} 
 : Send a virtual hug to a friend!
@@ -86,7 +86,7 @@
 ; $suggest {message}
 : Make a suggestion for the bot.
 
-= Fun Module =
+== Fun Module ==
 
 ; $dice [Amount of dice to roll] 
 : Rolls x amount of 6-sided dice and returns the number it lands on in chat.
@@ -140,7 +140,7 @@
 ; $gitgud 
 : git gud.
 
-= Leaderboard Module =
+== Leaderboard Module ==
 
 ; $leaderboard coins 
 : Prints out the leader-board containing the top users with the most coins.
@@ -148,7 +148,7 @@
 ; $leaderboard chips 
 : Prints out the leader-board containing the top users with the most chips.
 
-= Gamble Module =
+== Gamble Module ==
 
 ; $buychips {chip amount} 
 : Buy the specified amount of chips.
