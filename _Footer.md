@@ -1,1 +1,0 @@
-MogiiBot is a Discord Bot developed by Melissa (@MythicalCuddles) using the Discord.NET 1.0 Library. The project contains references to MelissasCode, a private library created by me to hold different variables and methods for my own use.
