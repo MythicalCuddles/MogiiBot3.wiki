@@ -1,1 +1,1 @@
-asdf
+[Commands](https://github.com/MythicalCuddles/MogiiBot3/wiki/Commands)
