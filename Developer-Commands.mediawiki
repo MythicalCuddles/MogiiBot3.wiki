@@ -29,24 +29,29 @@
 
 == Config Module ==
 
-$setconfig {command} {ulong value}
+; $setconfig nsfwserverid  {server id}
+: Set the NSFW Server ID.
 
-Commands include:
+; $setconfig rule34gamblechannelid {channel id}
+: Set the Channel ID for the Rule34 Game.
 
-nsfwserverid - Set the NSFW Server ID.
+; $setconfig mogiicraftserverid {server id}
+: Set the Main Server ID.
 
-rule34gamblechannelid - Set the Channel ID for the Rule34 Game.
+; $setconfig welcomechannelid {channel id}
+: Sets the Channel ID for the Welcome Channel.
 
-mogiicraftserverid - Set the Main Server ID.
+; $setconfig logchannelid {channel id}
+: Sets the Channel ID for the Main Server Log.
 
-welcomechannelid - Sets the Channel ID for the Welcome Channel.
+; $setconfig minecraftchannelid {channel id}
+: Sets the Channel ID for the MineCraft related chat.
 
-logchannelid - Sets the Channel ID for the Main Server Log.
+; $setconfig supportchannelid {channel id}
+: Set the Channel ID for the support messages to be forwarded to.
 
-minecraftchannelid - Sets the Channel ID for the MineCraft related chat.
+; $setconfig suggestchannelid {channel id}
+: Set the Channel ID for the suggest messages to be forwarded to.
 
-supportchannelid - Set the Channel ID for the support messages to be forwarded to.
-
-suggestchannelid - Set the Channel ID for the suggest messages to be forwarded to.
-
-ownerlogchannelid - Sets the Channel ID for the Backup Log.
+; $setconfig ownerlogchannelid {channel id}
+: Sets the Channel ID for the Backup Log.
