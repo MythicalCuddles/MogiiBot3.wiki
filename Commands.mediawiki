@@ -1,3 +1,6 @@
+[![mogiibot0](http://i.imgur.com/HjSr9wF.png)](https://github.com/MythicalCuddles/MogiiBot3/wiki)
+[![mogiibot1](http://i.imgur.com/LCzc6vk.png)](https://github.com/MythicalCuddles/MogiiBot3/wiki/Commands)
+
 Commands are split into different modules to keep commands together. You can only access the commands you have permission to use on Discord. 
 
 ; [[User Commands]]
