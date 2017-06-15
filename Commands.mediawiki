@@ -1,3 +1,6 @@
+[[File:http://i.imgur.com/HjSr9wF.png]]
+[[File:http://i.imgur.com/LCzc6vk.png]]
+
 Commands are split into different modules to keep commands together. You can only access the commands you have permission to use on Discord. 
 
 ; [[User Commands]]
