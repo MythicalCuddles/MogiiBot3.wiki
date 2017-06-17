@@ -138,6 +138,9 @@
 ; $force steamid {@user} {steamid} 
 : Force change the steamid for the user mentioned.
 
+; $force prefix {@user} {prefix}
+: Force change the custom prefix for the user mentioned.
+
 == Set Module ==
 
 ; $set status online 
