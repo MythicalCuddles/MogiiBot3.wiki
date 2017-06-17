@@ -58,6 +58,9 @@
 ; $about [@user] 
 : Sends the about information about the user into chat. If no user is specified, your about information is sent.
 
+; $setprefix {prefix}
+: Set your own custom prefix for you to use. This feature may cost you, so type '''$setprefix''' without the prefix parameter to see the cost.
+
 ; $setpronouns {pronouns} 
 : Set your pronouns so that others can see them.
 
