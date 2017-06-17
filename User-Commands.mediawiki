@@ -15,6 +15,9 @@
 ; $help
 : Sends a message linking back to this WIKI page, containing a list of all the commands available.
 
+; $help about
+: Sends a message about the available commands for the about embed for the user.
+
 ; $support [message]
 : Sends a support message to the support team. Please only use it if you have any issues with the bot!
 
