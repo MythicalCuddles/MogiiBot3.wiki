@@ -71,8 +71,13 @@
 ; $denyquote {quote id} 
 : Denies the quote and removes it from the request quote list
 
-; $quoteprice 
-: Returns the price that requesting a quote costs.
+; $quoteprice {price}
+: '''Alias:''' $changequoteprice, $updatequoteprice
+: Updates the request quote price.
+
+; $prefixprice {price}
+: '''Alias:''' $changeprefixprice, $updateprefixprice
+: Updates the cost for a user to custom set a prefix.
 
 ; $addvotelink {link} 
 : Adds a $vote link to the database.
