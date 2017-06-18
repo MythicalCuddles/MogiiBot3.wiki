@@ -75,6 +75,10 @@
 : '''Alias:''' $changequoteprice, $updatequoteprice
 : Updates the request quote price.
 
+; $prefixprice {price}
+: '''Alias:''' $changeprefixprice, $updateprefixprice
+: Updates the cost for a user to custom set a prefix.
+
 ; $addvotelink {link} 
 : Adds a $vote link to the database.
 
@@ -133,6 +137,9 @@
 
 ; $force steamid {@user} {steamid} 
 : Force change the steamid for the user mentioned.
+
+; $force prefix {@user} {prefix}
+: Force change the custom prefix for the user mentioned.
 
 == Set Module ==
 
