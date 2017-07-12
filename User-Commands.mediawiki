@@ -68,15 +68,6 @@
 : '''Alias:''' $setminecraftusername, $mcreg, $mcregister 
 : Assigns your Minecraft username with your Discord username.
 
-; $setxbox {gamertag} 
-: Assign your Xbox Gamertag with your Discord username.
-
-; $setpsn {psn} 
-: Assign your PSN with your Discord username.
-
-; $setnintendoid {id} 
-: Assign your Nintendo ID with your Discord username.
-
 ; $setsteam {steam id} 
 : Assign your Steam ID with your Discord username.
 
