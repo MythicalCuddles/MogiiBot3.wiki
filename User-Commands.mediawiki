@@ -23,9 +23,6 @@
 
 == Info Module ==
 
-; $stats 
-: Returns some statistics about the bot.
-
 ; $hotlines 
 : Sends links containing suicide prevention hotlines into the chat the command was issued.
 
