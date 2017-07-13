@@ -6,6 +6,9 @@ Commands are split into different modules to keep commands together. You can onl
 ; [[NSFW Commands]]
 : These commands will only be available to you if you have access to the NSFW Discord server. You may need to get an invite before you can issues these commands. Some of the commands are designed to only work in certain channels, so please look out for them if you wish to use the command.
 
+; [[Moderator Commands]]
+: A user can only use these commands if they have one of the following permissions: KickMembers, BanMembers, ManageMessages, ManageChannels.
+
 ; [[Admin Commands]]
 : These commands are only available to people with the '''Administrator''' Guild Permission. They usually allow settings and values to be updated through Discord, along with moderating settings set by users on the server.
 
