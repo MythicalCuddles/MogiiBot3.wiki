@@ -1,0 +1,16 @@
+== About the Command Format ==
+'''Command Syntax:''' $command ''or'' @MogiiBot#1772 command.
+
+; { parameter } 
+: Shows mandatory parameters
+
+; [ parameter ]
+: Shows optional parameters
+
+; ( parameter )
+: Shows aliases for the command
+
+== Moderator Module ==
+
+; $stats 
+: Returns some statistics about the bot.
