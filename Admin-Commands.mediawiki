@@ -103,7 +103,22 @@
 ; $deletemusic {music link id} 
 : Delete the music link from the database.
 
+; $addimage {image link}
+: Adds a $image link to the database.
+
+; $listimages
+: Returns a list of the image links along with the ID that the link was assigned in the database.
+
+; $editimage {image link id}
+: Update a image link on the list.
+
+; $deleteimage {image link id}
+: Delete the image link from the database.
+
 == Force Module ==
+
+; $force
+: Returns the syntax along with the available commands for the command.
 
 ; $force about {@user} {about description} 
 : Force change the about message for the user mentioned.
@@ -140,6 +155,9 @@
 
 == Set Module ==
 
+; $set
+: Returns the syntax along with the available commands for the command.
+
 ; $set status online 
 : '''Alias:''' ''online:'' active, green
 : Sets the bot's status to online.
@@ -163,6 +181,9 @@
 : Set the amount of users that appear in the leader-boards.
 
 == Send Module ==
+
+; $send
+: Returns the syntax along with the available commands for the command.
 
 ; $send channelmessage {channel id} {message} 
 : '''Alias:''' ''channelmessage:'' cmessage, channelmsg
