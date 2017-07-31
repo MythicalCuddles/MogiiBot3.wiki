@@ -14,3 +14,7 @@
 
 ; $guildprefix {prefix}
 : Customise the prefix the bot uses for the guild.
+
+; $setwelcome {welcome message}
+: '''Alias:''' $setwelcomemessage, $sw
+: Custom set the welcome message which is used to greet new users.
