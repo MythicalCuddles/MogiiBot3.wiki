@@ -40,10 +40,6 @@
 ; $finecoins {@user} {coins} 
 : Fine the mentioned user the specified amount of coins. A fine message is also posted.
 
-; $setwelcome {welcome message}
-: '''Alias:''' $setwelcomemessage, $sw
-: Custom set the welcome message which is used to greet new users.
-
 ; $testwelcome {@user} 
 : Replies to the channel the command was issued, testing the welcome message out with the mentioned user.
 
