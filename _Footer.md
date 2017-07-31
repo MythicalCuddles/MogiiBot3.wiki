@@ -7,5 +7,3 @@
 `MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318 `
 
 `Contact: melissa@mythicalcuddles.xyz | Email Suggestions Here: mogiibot@mythicalcuddles.xyz`
-
-`Copyright 2017 Melissa B. | Licensed under the MIT License.`
