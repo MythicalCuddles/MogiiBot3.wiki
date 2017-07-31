@@ -65,6 +65,9 @@
 : '''Alias:''' $setminecraftusername, $mcreg, $mcregister 
 : Assigns your Minecraft username with your Discord username.
 
+; $setsnapchat{name} 
+: Set your snapchat username to your profile so others can add you.
+
 ; $setname {name} 
 : Set your name so that others can see it.
 
