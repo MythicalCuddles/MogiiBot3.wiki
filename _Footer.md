@@ -3,6 +3,4 @@
 
 ***
 
-<p align="center">
-    `MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318 `
-</p>
+<p align="center">MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318</p>
