@@ -5,5 +5,3 @@
 
 
 `MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318 `
-
-`Contact: melissa@mythicalcuddles.xyz | Email Suggestions Here: mogiibot@mythicalcuddles.xyz`
