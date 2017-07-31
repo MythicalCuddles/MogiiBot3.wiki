@@ -1,1 +1,1 @@
-[![footer](http://i.imgur.com/YEgqCsm.png)](https://github.com/MythicalCuddles)
+[![footer](http://i.imgur.com/YEgqCsm.png)](http://mythicalcuddles.xyz)
