@@ -4,7 +4,7 @@
 ***
 
 
-`MogiiBot 3 | A Discord.Net Bot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318 `
+`MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissasCode Version 2.8.115.16318 `
 
 `Contact: melissa@mythicalcuddles.xyz | Email Suggestions Here: mogiibot@mythicalcuddles.xyz`
 
