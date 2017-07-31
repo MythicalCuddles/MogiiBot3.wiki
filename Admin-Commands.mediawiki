@@ -103,9 +103,6 @@
 ; $deletemusic {music link id} 
 : Delete the music link from the database.
 
-; $mclist 
-: Gets a list of all the Minecraft usernames that have been assigned to a Discord username.
-
 == Force Module ==
 
 ; $force about {@user} {about description} 
