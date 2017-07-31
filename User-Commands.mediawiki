@@ -65,9 +65,6 @@
 : '''Alias:''' $setminecraftusername, $mcreg, $mcregister 
 : Assigns your Minecraft username with your Discord username.
 
-; $setsteam {steam id} 
-: Assign your Steam ID with your Discord username.
-
 ; $setname {name} 
 : Set your name so that others can see it.
 
