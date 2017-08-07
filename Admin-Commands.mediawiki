@@ -181,7 +181,7 @@
 ; $send
 : Returns the syntax along with the available commands for the command.
 
-; $send channelmessage {channel id} {message} 
+; $send channelmessage {#channel} {message} 
 : '''Alias:''' ''channelmessage:'' cmessage, channelmsg
 : Sends a message to the channel specified.
 
