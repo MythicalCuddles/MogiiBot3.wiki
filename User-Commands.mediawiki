@@ -122,12 +122,8 @@
 : Try your luck to see if Senpai will notice you. Notice Me Senpai!
 
 ; $wallet
-: '''Alias:''' $purse, $balance, $bal
+: '''Alias:''' $purse, $balance, $bal, $coins, $mogiicoins
 : Check how many coins you have.
-
-; $coins [@user] 
-: Returns the amount of coins the specified user has. 
-: If no user is specified, your coins are returned.
 
 ; $givecoins {@user} {coins} 
 : Share your coins with the specified user.
@@ -140,6 +136,9 @@
 
 ; $music 
 : Get a random link from the list set by the staff.
+
+; $image
+: Gets a random image link from the list set by the staff.
 
 == Leaderboard Module ==
 
