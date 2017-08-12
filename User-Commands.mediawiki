@@ -102,9 +102,6 @@
 ; $disagree 
 : Disagree image is sent.
 
-; $hehe
-: hehe
-
 ; $gitgud 
 : git gud.
 
