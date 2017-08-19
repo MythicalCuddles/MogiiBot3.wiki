@@ -107,47 +107,11 @@
 ; $force coins {@user} {coins} 
 : Force change the coin value for the user mentioned.
 
-; $force xboxgamertag {@user} {gamertag} 
-: Force change the xbox gamertag for the user mentioned.
-
-; $force psn {@user} {netword name} 
-: Force change the psn for the user mentioned.
-
-; $force nintendoid {@user} {nintendoid} 
-: Force change the nintendo id for the user mentioned.
-
-; $force steamid {@user} {steamid} 
-: Force change the steamid for the user mentioned.
+; $force snapchat {@user} {snapchat username} 
+: Force change the snapchat username for the user mentioned.
 
 ; $force prefix {@user} {prefix}
 : Force change the custom prefix for the user mentioned.
-
-== Set Module ==
-
-; $set
-: Returns the syntax along with the available commands for the command.
-
-; $set status online 
-: '''Alias:''' ''online:'' active, green
-: Sets the bot's status to online.
-
-; $set status donotdisturb 
-: '''Alias:''' ''donotdisturb:'' dnd, disturb, red
-: Sets the bot's status to do not disturb.
-
-; $set status idle 
-: '''Alias:''' ''idle:'' afk, yellow
-: Sets the bot's status to idle.
-
-; $set status invisible 
-: '''Alias:''' ''invisible:'' hidden, offline, grey 
-: Sets the bot's status to invisible.
-
-; $set rule34 {value} 
-: Set the max gamble id for the rule 34 gamble game.
-
-; $set leaderboardamount {value} 
-: Set the amount of users that appear in the leader-boards.
 
 == Send Module ==
 
