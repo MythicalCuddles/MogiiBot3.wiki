@@ -15,12 +15,6 @@
 ; $help
 : Sends a message linking back to this WIKI page, containing a list of all the commands available.
 
-; $help about
-: Sends a message about the available commands for the about embed for the user.
-
-; $support [message]
-: Sends a support message to the support team. Please only use it if you have any issues with the bot!
-
 == Info Module ==
 
 ; $hotlines 
@@ -74,9 +68,6 @@
 ; $setgender {gender} 
 : Set your gender so that others can know.
 
-; $suggest {message}
-: Make a suggestion for the bot.
-
 == Fun Module ==
 
 ; $dice [Amount of dice to roll] 
@@ -96,11 +87,11 @@
 ; $nice 
 : NOICE image is sent.
 
-; $hehe
-: Hehe!
-
 ; $disagree 
 : Disagree image is sent.
+
+; $hehe
+: Hehe!
 
 ; $gitgud 
 : git gud.
@@ -139,7 +130,7 @@
 
 == Leaderboard Module ==
 
-; $leaderboard coins 
+; $leaderboard
 : Prints out the leader-board containing the top users with the most coins.
 
 == Slots Game Module ==
@@ -149,8 +140,8 @@
 
 == Higher Lower Game Module ==
 
-; $higher {amount of coins to use}
+; $dice higher {amount of coins to use}
 : Bet coins against the bot to roll dice. You win your bet if your number is higher than the bot's number.
 
-; $lower {amount of coins to use}
+; $dice lower {amount of coins to use}
 : Bet coins against the bot to roll dice. You win your bet if your number is lower than the bot's number.
