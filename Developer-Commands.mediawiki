@@ -12,9 +12,6 @@
 
 == Owner Module ==
 
-; $setupdatabase 
-: Sets up the database, adding all the users to the database. For setup and installation purposes only!
-
 ; $addteammember {@user} 
 : Add the user to the Development team.
 
@@ -36,5 +33,38 @@
 : '''Alias:''' $streaming, $twitchstreaming
 : Puts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
 
+; $editconfig status online 
+: '''Alias:''' ''online:'' active, green
+: Sets the bot's status to online.
+
+; $editconfig status donotdisturb 
+: '''Alias:''' ''donotdisturb:'' dnd, disturb, red
+: Sets the bot's status to do not disturb.
+
+; $editconfig status idle 
+: '''Alias:''' ''idle:'' afk, yellow
+: Sets the bot's status to idle.
+
+; $editconfig status invisible 
+: '''Alias:''' ''invisible:'' hidden, offline, grey 
+: Sets the bot's status to invisible.
+
 ; $editconfig toggleunknowncommand 
 : Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
+
+; $editconfig leaderboardamount {value} 
+: Set the amount of users that appear in the leader-boards.
+
+; $editconfig quoteprice {price}
+: '''Alias:''' changequoteprice, updatequoteprice
+: Updates the request quote price.
+
+; $editconfig prefixprice {price}
+: '''Alias:''' changeprefixprice, updateprefixprice
+: Updates the cost for a user to custom set a prefix.
+
+; $editconfig globallogchannel {channel mention}
+: Sets the channel for the log.
+
+; $editconfig rule34 {value} 
+: Set the max gamble id for the rule 34 gamble game.
