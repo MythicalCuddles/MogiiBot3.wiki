@@ -15,22 +15,6 @@
 ; $say {message} 
 : Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present.
 
-; $togglesenpai 
-: Toggles the $senpai command.
-
-; $togglequotes 
-: Toggles the $quote command.
-
-; $toggleunknowncommand 
-: Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
-
-; $playing {message} 
-: Changes the playing message for the bot.
-
-; $twitch {twitch.tv link} {playing message} 
-: '''Alias:''' $streaming, $twitchstreaming
-: Puts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
-
 ; $welcome {@user} 
 : Send the introduction messages into the assigned channels to welcome the user to the server. Command is available just in-case for some reason the bot fails to welcome a new user.
 
@@ -39,9 +23,6 @@
 
 ; $finecoins {@user} {coins} 
 : Fine the mentioned user the specified amount of coins. A fine message is also posted.
-
-; $testwelcome {@user} 
-: Replies to the channel the command was issued, testing the welcome message out with the mentioned user.
 
 ; $listtransactions 
 : Shows a list of all the transactions made.
@@ -66,14 +47,6 @@
 
 ; $denyquote {quote id} 
 : Denies the quote and removes it from the request quote list
-
-; $quoteprice {price}
-: '''Alias:''' $changequoteprice, $updatequoteprice
-: Updates the request quote price.
-
-; $prefixprice {price}
-: '''Alias:''' $changeprefixprice, $updateprefixprice
-: Updates the cost for a user to custom set a prefix.
 
 ; $addvotelink {link} 
 : Adds a $vote link to the database.
