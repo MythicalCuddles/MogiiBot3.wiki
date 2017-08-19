@@ -29,29 +29,12 @@
 
 == Config Module ==
 
-; $setconfig nsfwserverid  {server id}
-: Set the NSFW Server ID.
+; $editconfig playing {message} 
+: Changes the playing message for the bot.
 
-; $setconfig rule34gamblechannelid {channel id}
-: Set the Channel ID for the Rule34 Game.
+; $editconfig twitch {twitch.tv link} {playing message} 
+: '''Alias:''' $streaming, $twitchstreaming
+: Puts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
 
-; $setconfig mogiicraftserverid {server id}
-: Set the Main Server ID.
-
-; $setconfig welcomechannelid {channel id}
-: Sets the Channel ID for the Welcome Channel.
-
-; $setconfig logchannelid {channel id}
-: Sets the Channel ID for the Main Server Log.
-
-; $setconfig minecraftchannelid {channel id}
-: Sets the Channel ID for the MineCraft related chat.
-
-; $setconfig supportchannelid {channel id}
-: Set the Channel ID for the support messages to be forwarded to.
-
-; $setconfig suggestchannelid {channel id}
-: Set the Channel ID for the suggest messages to be forwarded to.
-
-; $setconfig ownerlogchannelid {channel id}
-: Sets the Channel ID for the Backup Log.
+; $editconfig toggleunknowncommand 
+: Toggle the "Unknown Command" message when the bot doesn't recognise the command typed.
