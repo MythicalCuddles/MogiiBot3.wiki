@@ -18,3 +18,9 @@
 ; $setwelcome {welcome message}
 : '''Alias:''' $setwelcomemessage, $sw
 : Custom set the welcome message which is used to greet new users.
+
+; $togglesenpai 
+: Toggles the $senpai command.
+
+; $togglequotes 
+: Toggles the $quote command.
