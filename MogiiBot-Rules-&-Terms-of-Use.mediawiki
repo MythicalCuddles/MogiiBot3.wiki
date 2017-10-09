@@ -1,6 +1,10 @@
 This page is still a work in progress. Expect it to be updated frequently and regularly.
 
+'''Ensure you are aware of our rules and what is acceptable when using our services.'''
+
 == Coin Refund Requests ==
+''This includes but not limited to: sending coins to another player, playing games etc.''
+
 '''There are no refunds for payments that have been made.''' Payments will only be refunded if a valid reason is presented. The team will discuss your situation in this case and come to a vote on whether or not your refund request will be granted. Before making the payment, please ensure that you have mentioned the correct user, and have entered the right amount of coins you wish to send. ''Refunds will not be made for mistyped payments!''
 
 == Exchanging REAL CURRENCY for VIRTUAL CURRENCY ==
