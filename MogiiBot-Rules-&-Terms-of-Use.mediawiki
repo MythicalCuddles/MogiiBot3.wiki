@@ -2,3 +2,6 @@ This page is still a work in progress. Expect it to be updated frequently and re
 
 == Coin Refund Requests ==
 '''There are no refunds for payments that have been made.''' Payments will only be refunded if a valid reason is presented. The team will discuss your situation in this case and come to a vote on whether or not your refund request will be granted. Before making the payment, please ensure that you have mentioned the correct user, and have entered the right amount of coins you wish to send. ''Refunds will not be made for mistyped payments!''
+
+== Exchanging REAL CURRENCY for VIRTUAL CURRENCY ==
+'''Under NO circumstances are you allowed to exchange real money for virtual coins.''' If you do this, we take no responsibility in what the outcomes are. If you are caught doing this, you may also be banned from using the Bot, along with other MythicalCuddles Services. '''We will not refund any exchanges, and we do not condone the action of exchanging real money for virtual coins.'''
