@@ -19,5 +19,5 @@ To be able to issue the following commands, you need to be a member of the NSFW 
 == NSFW Module ==
 
 ; $rule34gamble 
-: '''Alias:''' $34gamble
+: '''Alias:''' $34gamble, $rule34
 : Generates a random ID and returns an image from the Rule34 Website. (18+)
