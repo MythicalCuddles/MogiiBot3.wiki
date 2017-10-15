@@ -43,8 +43,8 @@
 ; $setabout {about message} 
 : Set your about message that others can see.
 
-; $setaboutrgb {r value} {g value} {b value}
-: Custom set the color of your about embed. You can find RGB values for colors here: http://www.colorhexa.com/
+; $setcustomrgb {r value} {g value} {b value}
+: Custom set the color of your embeds (Not all embeds will be affected by this). You can find RGB values for colors here: http://www.colorhexa.com/
 
 ; $about [@user] 
 : Sends the about information about the user into chat. If no user is specified, your about information is sent.
