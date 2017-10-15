@@ -26,12 +26,8 @@
 
 == Config Module ==
 
-; $editconfig playing {message} 
-: Changes the playing message for the bot.
-
-; $editconfig twitch {twitch.tv link} {playing message} 
-: '''Alias:''' $streaming, $twitchstreaming
-: Puts the bot into Streaming Mode if a twitch.tv link is provided, and also changes the playing message to the message sent.
+; $editconfig gameactivity {playing message} [twitch link]
+: Sets the playing message for the bot, and puts the bot into streaming mode if a link is specified.
 
 ; $editconfig status online 
 : '''Alias:''' ''online:'' active, green
