@@ -21,6 +21,9 @@
 ; $editfooter {@user} {footer message} 
 : Customise the footer message for the specified user.
 
+; $editiconurl {@user} {Author/Footer} {url}
+: Customise the author/footer icon for the specified user.
+
 ; $botignore {@user} 
 : Toggle if the bot ignores the specified user.
 
