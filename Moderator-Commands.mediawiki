@@ -37,3 +37,14 @@
 
 ; $embed send [#channel]
 : Sends the embed to the specified channel. If no channel is specified, then the embed is sent to the channel the command is issued in.
+
+== Show Config Module ==
+
+; $showconfig
+: Prints out the configuration for the bot and guild.
+
+; $showconfig bot
+: Prints out the configuration for the bot only.
+
+; $showconfig guild
+: Prints out the configuration for the guild only.
