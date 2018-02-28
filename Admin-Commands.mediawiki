@@ -60,18 +60,6 @@
 ; $deletevotelink {vote link id} 
 : Delete the vote link from the database.
 
-; $addmusic {link} 
-: Adds a $music link to the database.
-
-; $listmusic 
-: Returns a list of the music links along with the ID that the link was assigned in the database.
-
-; $editmusic {music link id} {link} 
-: Update a music link on the list.
-
-; $deletemusic {music link id} 
-: Delete the music link from the database.
-
 ; $addimage {image link}
 : Adds a $image link to the database.
 
