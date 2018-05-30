@@ -3,4 +3,4 @@
 
 ***
 
-<p align="center">MogiiBot | Developed by Melissa B. (@MythicalCuddles) | MelissaNet | MythicalCuddlesXYZ </p>
+<p align="center">MogiiBot3 | Developed by @MythicalCuddles | MythicalCuddlesXYZ </p>
