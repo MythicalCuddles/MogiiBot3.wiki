@@ -13,7 +13,7 @@
 == Server Owner Module ==
 
 ; $guildprefix {prefix}
-: Customise the prefix the bot uses for the guild.
+: Set the prefix for the bot for the guild.
 
 ; $setwelcome {welcome message}
 : '''Alias:''' $setwelcomemessage, $sw
@@ -36,3 +36,6 @@
 
 ; $rule34channel {channel mention}
 : Sets the channel that is used for rule34 gamble.
+
+; $toggleawardingcoins {channel mention}
+: Enable or disable coins being awarded in the mentioned channel.
