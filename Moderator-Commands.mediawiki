@@ -46,5 +46,8 @@
 ; $showconfig bot
 : Prints out the configuration for the bot only.
 
+; $showconfig strings
+: Prints out the configuration for the strings.
+
 ; $showconfig guild
 : Prints out the configuration for the guild only.
