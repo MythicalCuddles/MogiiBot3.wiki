@@ -27,10 +27,19 @@
 ; $botignore {@user} 
 : Toggle if the bot ignores the specified user.
 
+; $resetallcoins
+: Resets the coins of all the users the bot keeps a record off.
+
+; $die
+: Kills the process of the program.
+
 == Config Module ==
 
-; $editconfig gameactivity {playing message} [twitch link]
-: Sets the playing message for the bot, and puts the bot into streaming mode if a link is specified.
+; $editconfig 
+: Returns the syntax with available commands.
+
+; $editconfig activity {activity type} {activity message} [activity link]
+: Sets the playing message for the bot.
 
 ; $editconfig status online 
 : '''Alias:''' ''online:'' active, green
@@ -67,3 +76,12 @@
 
 ; $editconfig rule34 {value} 
 : Set the max gamble id for the rule 34 gamble game.
+
+; $editconfig minlengthforcoins
+: Set the required length of a message for a user to receive (a) coin(s).
+
+; $editstring 
+: Returns the syntax with available commands.
+
+; $editstring defaultwebsitename {name}
+: Sets the default name for the website.
