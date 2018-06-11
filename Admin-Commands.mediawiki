@@ -12,7 +12,7 @@
 
 == Admin Module ==
 
-; $say {message} 
+; $echo {message} 
 : Echos the message back into the channel, making the author the bot. The command message will be deleted if the required permissions are present.
 
 ; $welcome {@user} 
@@ -60,18 +60,6 @@
 ; $deletevotelink {vote link id} 
 : Delete the vote link from the database.
 
-; $addimage {image link}
-: Adds a $image link to the database.
-
-; $listimages
-: Returns a list of the image links along with the ID that the link was assigned in the database.
-
-; $editimage {image link id}
-: Update a image link on the list.
-
-; $deleteimage {image link id}
-: Delete the image link from the database.
-
 == Force Module ==
 
 ; $force
@@ -83,17 +71,20 @@
 ; $force name {@user} {name} 
 : Force change the name message for the user mentioned.
 
-; $force pronouns {@user} {pronouns} 
-: Force change the pronouns for the user mentioned.
-
 ; $force gender{@user} {gender} 
 : Force change the gender message for the user mentioned.
 
-; $force minecraftusername {@user} {username} 
-: Force change the Minecraft username message for the user mentioned.
+; $force pronouns {@user} {pronouns} 
+: Force change the pronouns for the user mentioned.
 
 ; $force coins {@user} {coins} 
 : Force change the coin value for the user mentioned.
+
+; $force mythicaltokens {@user} {tokens}
+: Force change the mythical tokens value for the user mentioned.
+
+; $force minecraftusername {@user} {username} 
+: Force change the Minecraft username message for the user mentioned.
 
 ; $force snapchat {@user} {snapchat username} 
 : Force change the snapchat username for the user mentioned.
@@ -101,15 +92,21 @@
 ; $force prefix {@user} {prefix}
 : Force change the custom prefix for the user mentioned.
 
+; $force websitename {@user} {name}
+: Force change the name for the website for the user mentioned.
+
+; $force websiteurl {@user} {url}
+: Force change the website URL for the user mentioned.
+
 == Send Module ==
 
 ; $send
 : Returns the syntax along with the available commands for the command.
 
 ; $send channelmessage {#channel} {message} 
-: '''Alias:''' ''channelmessage:'' cmessage, channelmsg
+: '''Alias:''' $cmessage, $channelmsg
 : Sends a message to the channel specified.
 
 ; $send privatemessage {@user} {message} 
-: '''Alias:''' ''privatemessage:'' pm, dm, directmessage
+: '''Alias:''' $pm, $dm, $directmessage
 : Sends a private message to the user specified.
