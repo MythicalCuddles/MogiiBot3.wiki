@@ -1,4 +1,4 @@
-[![footer](http://i.imgur.com/YEgqCsm.png)](http://mythicalcuddles.xyz)
+[![footer](http://imgserv.mythicalcuddles.xyz/MythicalCuddles.png)](http://mythicalcuddles.xyz)
 
 
 ***
